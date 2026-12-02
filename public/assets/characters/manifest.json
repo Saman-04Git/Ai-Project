@@ -1,0 +1,23 @@
+{
+  "cellSize": 128,
+  "framesPerClip": 6,
+  "clips": [
+    "idle",
+    "walk",
+    "run",
+    "jump",
+    "turn",
+    "ride",
+    "celebrate",
+    "failure"
+  ],
+  "heroes": [
+    "pikachu",
+    "wumpus",
+    "mario",
+    "steve",
+    "sonic",
+    "pacman",
+    "rider"
+  ]
+}
